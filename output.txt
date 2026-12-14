@@ -1,0 +1,10 @@
+# Captured 2026-12-14 on Ubuntu 24.04, Python 3.12 (case venv).
+# Command: python poc.py
+[1/3] starting mcp-sqlalchemy with read_only_mode (default)
+tools: execute_read_query, execute_query, list_schemas, get_table_relationships, list_tables, describe_table, get_table_data, get_unique_values
+[2/3] calling execute_query with a data-modifying CTE
+tool response: Query executed successfully.
+[3/3] checking the row
+email: 'safe@example.com' -> 'pwned'
+PASS: read_only_mode did not stop a WITH-prefixed UPDATE
+
